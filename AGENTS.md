@@ -80,3 +80,5 @@ See [`CONTRIBUTING.md`](./CONTRIBUTING.md) for contribution flow and PR guidelin
 - Tool registry: `nanobot/agent/tools/registry.py`
 - WebUI dev proxy config: `webui/vite.config.ts`
 - Tests mirror the `nanobot/` package structure.
+
+# 用户不熟悉python语法, 解释语法问题时类比c, c++, java语法, 辅助理解, 其他时候正常回答即可
